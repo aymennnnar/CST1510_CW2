@@ -1,0 +1,3 @@
+alice,$2b$12$wCtMIyDBTSeC98fgFLTIkOBqJZCtNtLN2u9vArYBpaOnS.JzbUe9O
+Aymen,$2b$12$nVof9KA/dvojWIGMgxAsau.kSyG3An1OFuDojlI2Hv.0brnUDWEQi
+aymen,$2b$12$ZISSwrSoLwcv1rlWXekLaOjXUoCPLPxR16FbM48.ktwBvHXqcpB2S
