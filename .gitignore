@@ -1,0 +1,9 @@
+.venv/
+.venv-1/
+__pycache__/
+*.py[cod]
+.env
+DATA/app.db
+DATA/users.txt
+.streamlit/secrets.toml
+.DS_Store
